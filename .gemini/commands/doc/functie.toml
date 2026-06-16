@@ -1,0 +1,15 @@
+description = "Generează documentație Google Style pentru o funcție Python."
+
+prompt = """
+Caută funcția Python numită: $args
+
+Analizează fișierele .py din directorul curent și generează un docstring în format Google Style.
+Include:
+- descriere scurtă
+- Args
+- Returns
+- Raises, dacă este cazul
+- un exemplu minimal de utilizare
+
+Răspunde în limba română.
+"""
